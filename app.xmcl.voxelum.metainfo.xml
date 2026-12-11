@@ -2,28 +2,29 @@
 <component type="desktop-application">
   <id>app.xmcl.voxelum</id>
   <name>X Minecraft Launcher</name>
-  <summary>Play and manage Minecraft</summary>
+  <summary>Modern Minecraft launcher with multi-instance, modpack, and multi-directory support</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
-  <developer_name>Voxelum</developer_name>
+  <developer id="app.xmcl">
+    <name>Voxelum</name>
+  </developer>
 
   <description>
     <p>
-      X Minecraft Launcher (XMCL) is a feature-rich Minecraft launcher that lets you manage
-      resources like modpacks, resource packs, mods, and shader packs. It integrates with Minecraft
-      Forge, Fabric, Quilt, CurseForge, and Modrinth.
+      X Minecraft Launcher (XMCL) is a modern, fast, and customizable Minecraft launcher for managing
+      instances, mods, modpacks, resource packs, shader packs, worlds, and servers. It natively integrates
+      with Forge, NeoForge, Fabric, Quilt, OptiFine, LabyMod, Modrinth, CurseForge, and FTB.
     </p>
     <p>Key features:</p>
     <ul>
-      <li>⚡️  Blazing-Fast Downloads: Concurrent multi-part downloads with HTTP/HTTPS socket reuse for maximum speed</li>
-      <li>📚 Isolated Multi-Instancing: Create conflict-free environments for mods, versions, and custom configurations</li>
-      <li>🗂 Smart Resource Management: Zero-duplication storage using hard/symbolic links to optimize disk space</li>
-      <li>📦 One-Click Modpacks: Fully compliant import/export for CurseForge &amp; Modrinth collections</li>
-      <li>🔧 Direct Mod Integration: Browse and install individual mods from CurseForge &amp; Modrinth</li>
-      <li>⚙️  All Major Mod Loaders: Native support for Forge, Fabric, and Quilt frameworks</li>
-      <li>🎨 Visual Enhancement Hub: Unified management for resource packs, shader packs, and texture packs</li>
-      <li>👥 Multi-Account Hub: Seamless switching between Microsoft, Mojang, and third-party accounts</li>
-      <li>🌐 Serverless Multiplayer: Built-in peer-to-peer hosting for instant game sharing</li>
+      <li>Blazing-Fast Downloads: Concurrent multi-part downloads with HTTP/HTTPS socket reuse for maximum speed</li>
+      <li>Multi-Directory &amp; Isolated Instances: Manage isolated instances or link multiple external Minecraft folders directly without copying files, complete with duplicate resolution</li>
+      <li>Smart Zero-Duplication Storage: Shared resource pool using hard and symbolic links to save disk space</li>
+      <li>All Major Mod Loaders: Native installation and updates for Forge, NeoForge, Fabric, Quilt, OptiFine, and LabyMod</li>
+      <li>Integrated Mod &amp; Modpack Store: Browse, install, update, and export packs from Modrinth, CurseForge, and FTB</li>
+      <li>Customizable Interface &amp; Big Picture: Classic and Notch sidebars, custom themes, Theme Store, and full gamepad Big Picture mode</li>
+      <li>Built-in Tools: Server hosting and P2P multiplayer, automatic backups and restore, screenshot manager, and crash log diagnostics</li>
+      <li>Multi-Account Management: Seamless switching between Microsoft and third-party accounts with skin and cape previews</li>
     </ul>
   </description>
 
@@ -31,24 +32,40 @@
 
   <screenshots>
     <screenshot type="default">
-      <caption>Main interface showing instance management</caption>
+      <caption>My Stuff dashboard with profile preview, news, and colored instance folders</caption>
       <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/home.png</image>
     </screenshot>
     <screenshot>
-      <caption>Creating a new game instance with mod loaders</caption>
-      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/create-instance.png</image>
+      <caption>Big Picture Mode for gamepad and couch gaming with full library navigation</caption>
+      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/big-picture.png</image>
     </screenshot>
     <screenshot>
-      <caption>Instance details and management</caption>
+      <caption>Instance overview with quick launch, playtime stats, mods, saves, and screenshot gallery</caption>
       <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/instance-details.png</image>
     </screenshot>
     <screenshot>
-      <caption>Modpack browser and search integration</caption>
+      <caption>Integrated store for browsing modpacks from Modrinth, CurseForge, and FTB</caption>
       <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/modpack-browser.png</image>
     </screenshot>
     <screenshot>
-      <caption>Server hosting and management dashboard</caption>
-      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/server-dashboard.png</image>
+      <caption>Creating a new game instance with Vanilla, Forge, NeoForge, Fabric, Quilt, OptiFine, and LabyMod</caption>
+      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/create-instance.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Mod manager with automatic folder organization, dependency checks, and updates</caption>
+      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/mods-manager.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Customizable Classic and Notch sidebars with free layout, shapes, and animations</caption>
+      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/appearance-themes.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Multi-directory support for linking external Minecraft folders without copying</caption>
+      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/multi-directory.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>Portable single-file backups and scheduled background auto-backup</caption>
+      <image>https://raw.githubusercontent.com/Voxelum/flatpak-metadata/main/screenshots/backup-restore.png</image>
     </screenshot>
   </screenshots>
 
@@ -232,10 +249,15 @@
     <keyword>mod</keyword>
     <keyword>modpack</keyword>
     <keyword>forge</keyword>
+    <keyword>neoforge</keyword>
     <keyword>fabric</keyword>
     <keyword>quilt</keyword>
     <keyword>curseforge</keyword>
     <keyword>modrinth</keyword>
+    <keyword>ftb</keyword>
+    <keyword>shader</keyword>
+    <keyword>resourcepack</keyword>
+    <keyword>gamepad</keyword>
   </keywords>
 
   <recommends>
@@ -245,8 +267,8 @@
   </recommends>
 
   <branding>
-    <color type="primary" scheme_preference="light">#14b8a6</color>
-    <color type="primary" scheme_preference="dark">#14b8a6</color>
+    <color type="primary" scheme_preference="light">#d9f7e8</color>
+    <color type="primary" scheme_preference="dark">#0f3d2e</color>
   </branding>
 
 </component>

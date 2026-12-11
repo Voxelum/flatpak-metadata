@@ -1,9 +1,10 @@
 [Desktop Entry]
 Name=X Minecraft Launcher
-Comment=A modern Minecraft Launcher
-Exec=xmcl-wrapper.sh
+Comment=Modern Minecraft launcher with multi-instance, modpack, and multi-directory support
+Exec=xmcl-wrapper.sh %U
 Icon=app.xmcl.voxelum
 Terminal=false
 Type=Application
-Categories=Game;
-Keywords=minecraft;game;launcher;
+Categories=Game;Utility;
+Keywords=minecraft;game;launcher;mods;modpack;forge;neoforge;fabric;quilt;
+StartupWMClass=xmcl
