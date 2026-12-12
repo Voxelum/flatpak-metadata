@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=X Minecraft Launcher
-Comment=Modern Minecraft launcher with multi-instance, modpack, and multi-directory support
+Comment=Play and manage Minecraft mods
 Exec=xmcl-wrapper.sh %U
 Icon=app.xmcl.voxelum
 Terminal=false

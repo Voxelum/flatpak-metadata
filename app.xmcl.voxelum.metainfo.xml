@@ -2,7 +2,7 @@
 <component type="desktop-application">
   <id>app.xmcl.voxelum</id>
   <name>X Minecraft Launcher</name>
-  <summary>Modern Minecraft launcher with multi-instance, modpack, and multi-directory support</summary>
+  <summary>Play and manage Minecraft mods</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
   <developer id="app.xmcl">
@@ -75,6 +75,9 @@
   <url type="vcs-browser">https://github.com/Voxelum/x-minecraft-launcher</url>
 
   <releases>
+    <release version="v0.76.0" date="2026-12-10">
+      <url>https://github.com/Voxelum/x-minecraft-launcher/releases/tag/v0.76.0</url>
+    </release>
     <release version="v0.75.0" date="2026-12-05">
       <url>https://github.com/Voxelum/x-minecraft-launcher/releases/tag/v0.75.0</url>
     </release>
